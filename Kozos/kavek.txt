@@ -1,0 +1,15 @@
+Classic Espresso;Espresso;Brazília;Sötét;5;2;2;4;csokoládé,pörkölt dió,karamell;750;0;0;1
+Ristretto Forte;Ristretto;Kolumbia;Sötét;5;2;1;5;étcsokoládé,dohány,fűszeres;800;0;0;1
+Lungo Dolce;Lungo;Guatemala;Közepes;3;3;3;2;kakaó,mogyoró,barna cukor;850;0;0;1
+Americano House;Americano;Brazília;Közepes;3;2;2;3;dió,csokoládé;800;0;0;1
+Cappuccino Classico;Cappuccino;Kolumbia;Közepes;3;2;4;2;karamell,tejszínes,kakaó;1100;1;0;1
+Vanilla Latte;Latte;Brazília;Közepes;2;1;5;1;vanília,tejes,édes;1350;1;0;1
+Flat White Reserve;Flat White;Etiópia;Közepes;4;3;3;2;mandula,méz,bársonyos;1250;1;0;1
+Macchiato Piccolo;Macchiato;Costa Rica;Közepes;4;2;3;3;karamell,tejhab,pörkölt mogyoró;900;1;0;1
+Mocha Brownie;Mocha;Kenya;Sötét;3;2;5;2;csokoládé,brownie,tejszínhab;1450;1;0;1
+Iced Coffee Citrus;Jeges kávé;Etiópia;Világos;2;5;3;1;citrus,bergamott,virágos;1200;0;0;1
+Cold Brew Night;Cold Brew;Kolumbia;Közepes;3;2;4;1;kakaó,szilva,lágy;1300;0;0;1
+Filter Kenya AA;Filter;Kenya;Világos;2;5;2;1;feketeribizli,grapefruit,teás;1000;0;0;1
+Decaf Espresso;Espresso;Mexikó;Közepes;2;2;3;2;mogyoró,tejcsokoládé;850;0;1;1
+Decaf Latte;Latte;Mexikó;Közepes;1;1;4;1;tejes,mogyoró,lágy;1300;1;1;0
+Single Origin Yirgacheffe;Filter;Etiópia;Világos;2;4;3;1;jázmin,barack,citrom;1150;0;0;1
